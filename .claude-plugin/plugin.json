@@ -1,0 +1,14 @@
+{
+  "name": "design-skill",
+  "displayName": "Design Skill",
+  "description": "Build a design doc one section at a time, from problem statement to big tasks, so you understand every step. Works for new systems and changes to existing ones.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Udit Khandelwal",
+    "url": "https://github.com/uditk2"
+  },
+  "homepage": "https://github.com/uditk2/design-skill",
+  "repository": "https://github.com/uditk2/design-skill",
+  "license": "MIT",
+  "keywords": ["design", "design-doc", "architecture", "planning", "scoping", "spec"]
+}

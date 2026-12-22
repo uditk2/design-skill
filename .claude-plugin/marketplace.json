@@ -1,0 +1,15 @@
+{
+  "name": "uditk2-design-skill",
+  "description": "Design Skill: build design docs with AI one section at a time, so you understand every step.",
+  "owner": {
+    "name": "Udit Khandelwal",
+    "url": "https://github.com/uditk2"
+  },
+  "plugins": [
+    {
+      "name": "design-skill",
+      "source": "./",
+      "description": "Build a design doc one section at a time, from problem statement to big tasks, so you understand every step."
+    }
+  ]
+}
